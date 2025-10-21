@@ -1,0 +1,14 @@
+{
+    "name": "shop-app",
+    "version": "1.0.0",
+    "description": "Mô phỏng website mua sắm: Đăng ký & Tìm kiếm sản phẩm",
+    "type": "module",
+    "scripts": {
+      "test": "jest"
+    },
+    "dependencies": {},
+    "devDependencies": {
+      "jest": "^29.7.0"
+    }
+  }
+  
